@@ -1,0 +1,55 @@
+<!doctype html><html lang="ru">
+<head><meta charset="utf-8"><style>[hidden]{display:none!important} img{max-width:100%}</style>
+	<meta>
+	<style>
+		fieldset {
+			background-color: #F5F5DC;
+		}
+		input {
+			margin: 5px;
+		}
+		label {
+			font-size: 14pt;
+			font-family: "Times New Roman";
+		}
+		.mark {
+			font-size: 13pt;
+			font-family: "Times New Roman";
+			color: #0000FF;
+		}
+		legend {
+			font-size: 16pt;
+			font-family: "Times New Roman";
+			color: #0000FF;
+		}
+		
+		#warning {
+			font-size: 15pt;
+			font-family: "Times New Roman";
+			color: #FF0000;
+		}
+		
+	</style>	
+	
+	
+	
+</head>
+<body>
+<form id="personal_data">
+	<fieldset>
+		<legend>Персональные данные</legend>
+			<div><label>ФИО</label><input type="text" name="fio"></div>
+			<div><label>Телефон</label><input type="text" name="tel"></div>
+			<div><label>E-mail</label><input type="text" name="email"></div>
+			<div><label>Почтовый индекс</label><input type="text" name="post_index"></div>
+			<div class="mark">Женат(замужем)</div>
+			<div><label>Да</label><input type="radio" id="married" name="married" value="yes"><label>Нет</label><input type="radio" id="single" name="married" value="no"></div>
+			<div id="partner_data"><label>ФИО супруга (супруги)</label><input type="text" name="fio_partner"></div>
+			<div id="warning">Не все поля формы заполнены</div>
+	</fieldset>
+	<button id="send_data" value="submit">ОК</button>
+	<button value="reset">Отмена</button>	
+</form>
+<script type="module" src="./z2.js"></script>
+</body>
+</html>

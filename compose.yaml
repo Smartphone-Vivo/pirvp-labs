@@ -1,0 +1,35 @@
+services:
+  postgres:
+    image: postgres:17
+    environment:
+      POSTGRES_USER: pirvp
+      POSTGRES_PASSWORD: pirvp-local
+      POSTGRES_DB: pirvp
+    volumes:
+      - postgres:/var/lib/postgresql/data
+      - ./backend/init.sql:/docker-entrypoint-initdb.d/01-labs.sql:ro
+      - ./backend/flags:/seed-flags:ro
+    healthcheck:
+      test: ["CMD", "pg_isready", "-h", "127.0.0.1", "-U", "pirvp", "-d", "pirvp"]
+      interval: 2s
+      timeout: 3s
+      retries: 30
+
+  backend:
+    build: ./backend
+    environment:
+      DATABASE_URL: postgres://pirvp:pirvp-local@postgres:5432/pirvp?sslmode=disable
+      FLAGS_FILES_URL: postgres://pirvp:pirvp-local@postgres:5432/flags_files?sslmode=disable
+      FLAGS_BYTES_URL: postgres://pirvp:pirvp-local@postgres:5432/flags_bytes?sslmode=disable
+      TZ: Europe/Moscow
+    ports:
+      - "127.0.0.1:18080:8080"
+    volumes:
+      - uploads:/app/uploads
+    depends_on:
+      postgres:
+        condition: service_healthy
+
+volumes:
+  postgres:
+  uploads:

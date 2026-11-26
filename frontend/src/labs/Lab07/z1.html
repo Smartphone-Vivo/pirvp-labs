@@ -1,0 +1,46 @@
+<!doctype html><html lang="ru">
+<head><meta charset="utf-8"><style>[hidden]{display:none!important} img{max-width:100%}</style>
+	<meta>
+	<style>
+		fieldset {
+			background-color: #F5F5DC;
+		}
+		input {
+			margin: 5px;
+		}
+		label {
+			font-size: 14pt;
+			font-family: "Times New Roman";
+		}
+	</style>	
+	
+	
+</head>
+<body>
+<form id="calculation">
+	<select name="sel_value" id="sel_val">
+		<option value="default">Выберите величину</option>
+		<option value="time">Время</option>
+		<option value="speed">Скорость</option>
+		<option value="distance">Расстояние</option>
+	</select>	
+	
+	<fieldset id="start_data">
+		<legend>Данные для расчета</legend>
+		<div id="time"><label>Время, ч</label><input type="text" name="val_time"></div>
+		<div id="speed"><label>Скорость, км/ч</label><input type="text" name="val_speed"></div>
+		<div id="distance"><label>Расстояние, км</label><input type="text" name="val_distance"></div>		
+	</fieldset>
+	
+	<button id="count_button">Рассчитать</button>
+	
+	<fieldset id="results">
+		<legend>Результат</legend>
+		<label>Результат</label><input type="text" name="result">
+	</fieldset>
+	
+	<button id="reset" value="reset">Сброс</button>
+</form>
+<script type="module" src="./z1.js"></script>
+</body>
+</html>

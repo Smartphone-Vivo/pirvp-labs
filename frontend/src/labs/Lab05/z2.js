@@ -1,0 +1,6 @@
+$('p').css({ textIndent: '30px', fontFamily: 'Times New Roman', fontSize: '14pt' })
+$('img').attr({ alt: 'Рис. 17. Применение свойства float', title: 'Рис. 17. Применение свойства float' })
+  .css({ display: 'block', margin: '0 auto', float: 'none', maxWidth: '100%' })
+$('#list_1 li').css({ fontStyle: 'italic', fontSize: '12pt' })
+$('#list_2 li').css({ textDecoration: 'underline', fontSize: '12pt' })
+$('#copy').text('© Работа выполнена студентом ИВТ-231 Попов')

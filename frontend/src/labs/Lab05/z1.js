@@ -1,0 +1,6 @@
+$('body').css('background-color', '#f5f5eb')
+$('h2').css('text-decoration', 'underline')
+$('p').addClass('text')
+$('#tabHeader').removeAttr('align').css({ textAlign: 'left', fontWeight: 'bold' })
+$('table tr:nth-child(even)').css('background-color', '#e5ebf1')
+$('body').append($('<footer>').text('© Работа выполнена студентом ИВТ-231 Попов'))

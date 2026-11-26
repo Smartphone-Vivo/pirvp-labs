@@ -1,0 +1,104 @@
+body {
+  font-family: system-ui, sans-serif;
+  color: #161616;
+}
+
+.layout {
+  display: grid;
+  grid-template-columns: minmax(7rem, 11rem) minmax(0, 1fr);
+  gap: clamp(12px, 3vw, 32px);
+  align-items: start;
+  padding: clamp(12px, 3vw, 24px);
+}
+
+.sidebar {
+  display: grid;
+  gap: 4px;
+  padding: 8px;
+  background: white;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+}
+
+.sidebar a {
+  padding: 6px 10px;
+  border-radius: 4px;
+  color: inherit;
+  text-decoration: none;
+}
+
+.sidebar a:hover,
+.sidebar a[aria-current='page'] {
+  background: #eee;
+}
+
+main h1 {
+  margin: 0;
+  font-size: clamp(1.25rem, 3vw, 2rem);
+}
+
+.lab section {
+  margin-block: 16px;
+  padding-block: 12px;
+  border-top: 1px solid #ddd;
+}
+
+.lab h2 {
+  margin-top: 0;
+  font-size: 1.25rem;
+}
+
+.lab-controls {
+  display: flex;
+  align-items: end;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.lab-controls label {
+  display: grid;
+  gap: 4px;
+}
+
+.lab :is(button, input, select),
+.lab-controls button {
+  font: inherit;
+  padding: 4px 8px;
+}
+
+.lab-controls button[aria-pressed='true'] {
+  background: #ddd;
+}
+
+.lab-frame {
+  display: block;
+  box-sizing: border-box;
+  width: 100%;
+  height: max(460px, 72vh);
+  border: 1px solid #ddd;
+}
+
+.lab table {
+  display: block;
+  overflow-x: auto;
+  border-collapse: collapse;
+}
+
+.lab th,
+.lab td {
+  padding: 4px 8px;
+  border: 1px solid #ddd;
+  text-align: left;
+}
+
+.base-conversions td {
+  font-family: monospace;
+  text-align: right;
+}
+
+.country-flag {
+  display: block;
+  max-width: min(100%, 20rem);
+  max-height: 14rem;
+  object-fit: contain;
+}

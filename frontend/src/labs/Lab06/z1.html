@@ -1,0 +1,87 @@
+<!doctype html><html lang="ru">
+<head><meta charset="utf-8"><style>[hidden]{display:none!important} img{max-width:100%}</style>
+<style>
+.text1 {
+	font-size: 14pt;
+	font-family: "Times New Roman";	
+	color: red;
+}
+
+.text2 {
+	font-size: 12pt;
+	font-family: Arial;
+	color: green;	
+}
+
+.text3 {
+	font-size: 12pt;
+	font-family: Verdana;	
+	color: blue;	
+}
+
+</style>
+
+
+</head>
+
+<body>
+
+	<fieldset>
+		<legend>
+			Выбор стиля текста
+		</legend>
+		<button>Стиль 1</button>
+		<button>Стиль 2</button>
+		<button>Стиль 3</button>
+		<button>Сброс</button>
+	</fieldset>
+	<fieldset>
+		<legend>
+			Выбор цвета фона
+		</legend>
+		<select id="backcolor" name="color">
+			<option value="white">white</option>
+			<option value="aqua">aqua</option>
+			<option value="beige">beige</option>
+			<option value="cyan">cyan</option>
+			<option value="deepskyblue">deepskyblue</option>
+			<option value="lightyellow">lightyellow</option>
+		</select>
+	</fieldset>
+<p>
+	
+</p>
+<p>
+Теги тела документа предназначены для управления отображением информации в браузере пользователя. Тело документа состоит из:
+</p>
+<ul id="list_1">
+	<li>иерархических контейнеров и заставок;</li>
+	<li>заголовков различного уровня;</li>
+	<li>блоков (параграфы, списки, формы, таблицы, изображения и т.д.);</li>
+	<li>горизонтальных линий и адресов;</li>
+	<li>текста, разбитого на области действия стилей (подчеркивание, выделение, курсив);</li>
+	<li>графики, гипертекстовых ссылок и т.д.</li>
+</ul>
+<p>Тело документа – контейнер &lt;body&gt;. Описание тегов тела документа следует начать с тега <body>, который имеет ряд атрибутов.</p>
+<p>Атрибут background определяет фон, на котором отображается текст документа. Так, если источником для фона HTML-документа является графический файл image.jpg, то начальный тег будет выглядеть так:</p>
+	&lt;body background="image.jpg"&gt;
+<p>В качестве значения данного атрибута используется адрес в сокращенной форме URL. В данном случае это адрес локального файла. 
+В отличие от обычных изображений, для фона не устанавливаются ширина и высота, и он всегда отображается в натуральную величину с масштабом 100%. Если рисунок по размеру меньше окна браузера, то картинка повторяется по горизонтали вправо и вниз, выстраиваясь, как мозаика.</p>
+<p>Существуют также следующие основные атрибуты тега &lt;body&gt;:</p>
+<ul id="list_2">
+	<li>bgcolor – определяет цвет фона документа;</li>
+	<li>text – определяет цвет текста;</li>
+	<li>link – определяет цвет непосещенных ссылок;</li>
+	<li>vlink – определяет цвет посещенных ссылок;</li>
+	<li>alink – определяет цвет активных ссылок.</li>
+</ul>	
+<p>В качестве значения данных атрибутов может использоваться английское обозначение цвета (red, white, darkblue) или константа вида #XXXXXX, определяющая цвет в терминах RGB (Red, Green , Blue) в шестнадцатеричной нотации.</p>
+
+<h3>Пример использования JavaScript для создания так называемого Rollover Image</h3>
+<div align="center">
+	<img id="Roll" src="Pics/pic1.jpg">
+</div>
+<script src="/jquery-3.6.1.min.js"></script>
+<script type="module" src="./z1.js"></script>
+</body>
+</html>
